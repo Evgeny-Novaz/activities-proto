@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="48" height="24" viewBox="0 0 48 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Content">
+<mask id="path-1-inside-1_0_250" fill="white">
+<path d="M0 12C0 5.37258 5.37258 0 12 0H36C42.6274 0 48 5.37258 48 12V12C48 18.6274 42.6274 24 36 24H12C5.37258 24 0 18.6274 0 12V12Z"/>
+</mask>
+<path d="M0 12M48 12M48 12M0 12M12 0V1H36V0V-1H12V0ZM48 12M36 24V23H12V24V25H36V24ZM0 12M12 24V23C5.92487 23 1 18.0751 1 12H0H-1C-1 19.1797 4.8203 25 12 25V24ZM48 12H47C47 18.0751 42.0751 23 36 23V24V25C43.1797 25 49 19.1797 49 12H48ZM36 0V1C42.0751 1 47 5.92487 47 12H48H49C49 4.8203 43.1797 -1 36 -1V0ZM12 0V-1C4.8203 -1 -1 4.8203 -1 12H0H1C1 5.92487 5.92487 1 12 1V0Z" fill="#8A8E93" mask="url(#path-1-inside-1_0_250)"/>
+<circle id="knob" cx="12" cy="12" r="8" fill="#8A8E93"/>
+</g>
+</svg>
